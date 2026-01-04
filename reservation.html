@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ネイル予約</title>
+
+  <!-- CSSはこのstyleタグ内にまとめています -->
+  <style>
+    /* ===== 共通設定 ===== */
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background-color: #6f8796; /* 全体の背景色 */
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 16px;
+      margin-top: 40px;
+      border-bottom: 1px solid #ffffff;
+      padding-bottom: 8px;
+    }
+
+    /* ===== 上部レイアウト ===== */
+    .top {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .text-area {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .text-area ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px 0;
+    }
+
+    .text-area li {
+      margin-bottom: 8px;
+    }
+
+    .examples {
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    .examples span {
+      color: #ffb3b3;
+    }
+
+    /* ===== 画像 ===== */
+    .image-area {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: #ccc;
+    }
+
+    .image-area img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ===== ボタン ===== */
+    .buttons {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 240px;
+    }
+
+    .buttons a {
+      text-align: center;
+      padding: 14px;
+      background-color: #ffc2c2;
+      color: #333;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 14px;
+    }
+
+    /* ===== 下部情報 ===== */
+    .info {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-top: 60px;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .info ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .shop-info p {
+      margin: 4px 0;
+    }
+
+    /* ===== スマホ対応 ===== */
+    @media screen and (max-width: 600px) {
+      .top {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .image-area {
+        margin-top: 20px;
+      }
+
+      .info {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- 上部エリア -->
+    <div class="top">
+      <div class="text-area">
+        <h1>ネイル予約</h1>
+
+        <ul>
+          <li>・ハンド／フット</li>
+          <li>・メニュー例</li>
+          <li>　ワンカラー</li>
+          <li>　ラメグラ</li>
+          <li>　デザインの持ち込み</li>
+        </ul>
+
+        <div class="examples">
+          <p>例①：外部予約</p>
+          <p><span>下のボタンから空き状況を確認し、ご予約ください</span></p>
+
+          <p>例②：DM／LINE予約</p>
+          <p><span>ご希望日時・メニューをお送りください</span></p>
+        </div>
+      </div>
+
+      <!-- 画像 -->
+      <div class="image-area">
+        <!-- 実際の画像パスに差し替えてください -->
+        <img src="nail.jpg" alt="ネイル画像">
+      </div>
+    </div>
+
+    <!-- ボタン -->
+    <div class="buttons">
+      <a href="#">予約する</a>
+      <a href="#">空き状況を見る</a>
+    </div>
+
+    <!-- 下部情報 -->
+    <h2>LEARN ABOUT:</h2>
+
+    <div class="info">
+      <ul>
+        <li>・当日キャンセル不可</li>
+        <li>・遅刻は施術時間短縮の可能性あり</li>
+        <li>・オフ有無は事前申告</li>
+      </ul>
+
+      <div class="shop-info">
+        <p>〒703-0000　岡山県岡山市〇〇〇〇〇〇</p>
+        <p>open　9:00-17:00</p>
+        <p>closed　火曜日</p>
+        <p>tel　000-000-000</p>
+        <p>instagram　nail_et_moi</p>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
